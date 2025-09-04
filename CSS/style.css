@@ -1,0 +1,44 @@
+:root {
+    --bg1: #070b1d;
+--bg2: #5f6486;
+--card: rgba(8, 12, 34, 0.7);
+--border: rgba(179, 180, 245, 0.35);
+--neon1: #7c3aed; /* purple */
+--neon2: #60a5fa; /* blue */
+--text: #e5e7eb;
+--muted: #9aa0b2;
+--success: #22c55e;
+--danger: #ef4444;
+}
+
+body {
+height: 100vh;
+justify-items: center;
+align-content: center;    
+margin: 8px;
+font-family: "Poppins", system-ui, Arial, sans-serif;
+color: var(--text);
+background: radial-gradient(1200px 600px at 20% -10%, #1b1f3a33, transparent),
+radial-gradient(1000px 500px at 110% 110%, #3b0a7633, transparent),
+linear-gradient(135deg, var(--bg1), var(--bg2));
+overflow-y: auto;
+}
+
+form {
+    width: 600px;
+    border: 1px solid teal;
+    padding: 8px;
+    border-radius: 10px;
+    color: white
+   
+}
+section {
+    box-sizing: border-box;
+    color: white
+}
+
+input {
+    width: 250px;
+    height: 50PX;
+
+}

@@ -4,8 +4,51 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="CSS/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 </head>
 <body>
+    <header>
+      
+        <H1 class="text-3x1 font-bold">My Todo List</H1>
+    </header>
+
+    <main>
+
+        <section id="todo-input-section" class="py-[16px]">
+            <form action="">
+
+            <input type="text" class="input border-b p-2"  id="todo-input" placeholder="Add new taks..."> 
+
+            <input type="date" class="input" placeholder="Select due date...">
+
+            <button type="button" id="add-todo-button" onclick="validateInput();"class="bg-blue-500 text-white px-4 py-2">Add</button>
+            </form>
+        </section>
+        <section  class="flex justify-between">
+            <select name="Filter" id="filter" class="px-3 py-2 rounded-xl bg-black/60 border border-indigo-400/40 text-white focus:outline-none focus:ring-2 focus:ring-indigo-500" >
+               <option value="all">All</option>
+
+               <option value="pending">Pending</option>
+
+               <option value="done">Done</option>
+            </select>
+            <button id=" deleteAllTodo" class="px-4 py-2 rounded-xl bg-gradient-to-r from-red-600 to-pink-600 hover:from-red-500 hover:to-pink-500 shadow-lg">DELETE ALL </button>
+        </section>
+
+        <section class="py-[16px]">
+            <ul id="todo-list" class="text-center">
+                <p>No taks add yet.</p>
+            </ul>
+        </section>
+    </main>
+
+    <footer class="text-center py-4">
+        <p>&copy; 2025 Singgih Todo List</p>
+    </footer>
+
+    <script src="script.js"></script>
     
+
 </body>
 </html>
